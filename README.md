@@ -1,70 +1,126 @@
-# Getting Started with Create React App
+### 📌 Project Description
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Belediye Site** is a comprehensive municipal request and management platform built with **React** and **Firebase**.
+The system enables citizens to easily submit requests, complaints, and suggestions, while providing municipal employees (memur) and administrators (admin) with powerful tools to manage, track, and resolve these requests efficiently.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+### 🎯 Purpose
 
-### `npm start`
+The goal of this project is to create a transparent and user-friendly digital service for municipalities where:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **Citizens** can directly communicate their needs, problems, and feedback.
+* **Employees (Memur)** can manage incoming requests, update statuses, and collaborate with colleagues.
+* **Administrators** can oversee the entire system, assign responsibilities, and track performance.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+### 🚀 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+#### For Citizens (Guest Users)
 
-### `npm run build`
+* Submit different types of requests such as **complaints, suggestions, support, environmental issues, infrastructure problems, transportation, emergency reports**, and more.
+* Choose **priority level** (Low, Medium, High, Urgent) when creating a request.
+* Automatically receive a **unique request ID (tracking number)** for follow-up.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+#### For Employees (Memur Panel)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* View, filter, and search through all requests by **date, category, or priority**.
+* Access detailed request information in a modal with:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+  * Citizen details
+  * Request description
+  * Uploaded files (images, documents, etc.)
+  * Status log with history of changes
+  * Internal notes with author tracking
+* Update the status of requests: **Pending, In Progress, Completed, Rejected**.
+* Add extra files and respond to requests.
+* Create new requests internally (e.g., technical issues, maintenance) with automatic unique IDs.
 
-### `npm run eject`
+#### For Administrators (Admin Panel)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Manage employees:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  * Assign or change **roles** (Admin / Employee).
+  * Enable or disable accounts.
+  * Send password reset links.
+* View all citizen and employee-created requests.
+* Change request statuses directly.
+* Monitor which employee is assigned to which request.
+* Export data to **CSV** for reporting and auditing.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### ⚙️ Tech Stack
 
-## Learn More
+* **Frontend**: React (with hooks & functional components)
+* **Backend**: Firebase Firestore (real-time database)
+* **Authentication**: Firebase Authentication (role-based access: citizen, employee, admin)
+* **Storage**: Firebase Storage (file uploads for attachments)
+* **Deployment**: Easily deployable to Firebase Hosting, Vercel, or Netlify
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 🛠️ Key Highlights
 
-### Code Splitting
+* **Role-based Authentication** → Different views and permissions for citizens, employees, and admins.
+* **Dynamic Request Tracking** → Each request automatically generates a unique tracking number.
+* **CSV Export** → For offline record-keeping and reporting.
+* **Scalable Design** → Modular structure that can be extended with new request categories or features.
+* **User-Friendly UI** → Clean, modern interface with modal-based details, soft edges, and responsive design.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### 📌 Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Integration with **SMS/Email notifications** for request updates.
+* **Analytics dashboard** for admins (e.g., number of requests per category, response times).
+* **Mobile application** (React Native / Flutter) for broader accessibility.
+* Multi-language support (Turkish/English).
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+👉 This project demonstrates a **real-world application** for municipalities, showcasing how modern web technologies can be used to enhance public services and digital governance.
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Tabii 👍 Sana kısa ve anlaşılır bir **README.md** taslağı yazayım. İngilizce olacak ve GitHub’dan projeyi indirip kurmak isteyenler için hızlı bir rehber olacak:
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
+## 🚀 Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 1. Clone the Repository
+```bash
+git clone https://github.com/MustafaOnurBayram/belediye-site.git
+cd belediye-site
+````
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Setup Firebase
+
+* Add your Firebase configuration values:
+
+
+### 4. Run the Development Server
+
+```bash
+npm start
+```
+
+The app will be available at: [http://localhost:3000](http://localhost:3000)
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
