@@ -1,25 +1,42 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route, Navigate } from "react-router-dom";
+import AuthForm from "./components/AuthForm";
+import GuestRequestForm from "./components/GuestRequestForm";
+import MemurPanel from "./pages/MemurPanel";
+import AdminPanel from "./pages/AdminPanel";
+import ProtectedRoute from "./components/ProtectedRoute";
+import StaffRequestForm from "./components/StaffRequestForm";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+      <Route path="/" element={<AuthForm />} />
+      <Route path="/misafir-talep" element={<GuestRequestForm />} />
+
+      <Route
+        path="/memur"
+        element={
+          <ProtectedRoute allow={["memur", "admin"]}>
+            <MemurPanel />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/admin"
+        element={
+          <ProtectedRoute allow={["admin"]}>
+            <AdminPanel />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/memur/yeni"
+        element={
+          <ProtectedRoute allow={["memur","admin"]}>
+            <StaffRequestForm />
+          </ProtectedRoute>
+        }
+        />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
   );
 }
-
-export default App;

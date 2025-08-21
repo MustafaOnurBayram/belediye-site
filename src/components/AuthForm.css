@@ -1,0 +1,13 @@
+.auth-container{display:flex;justify-content:center;align-items:center;min-height:100vh;background-size:cover;background-position:center;font-family:'Segoe UI',sans-serif}
+.auth-box{background:rgba(255,255,255,.94);padding:2rem;border-radius:12px;width:360px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.logo{width:120px;height:auto;margin-bottom:1rem}
+.auth-box h2{margin-bottom:1rem;color:#1e3d2f;font-size:1.5rem}
+.tabs{display:flex;gap:8px;margin:8px 0 16px}
+.tab{flex:1;padding:10px;border-radius:8px;border:1px solid #d3d3d3;background:#f7f7f7;cursor:pointer}
+.tab.active{background:#1e8449;color:#fff;border-color:#1e8449}
+.auth-input{width:100%;padding:12px;margin:8px 0 16px;border-radius:6px;border:1px solid #ccc;font-size:1rem}
+.auth-button{width:100%;padding:12px;background:#1e8449;border:none;border-radius:6px;color:#fff;font-weight:700;cursor:pointer}
+.auth-button:hover{background:#145a32}
+.guest-line{margin-top:14px;display:flex;flex-direction:column;gap:6px;color:#2c3e50}
+.guest-button{background:transparent;color:#1e8449;border:0;cursor:pointer;font-weight:700;text-decoration:underline}
+.error-text{margin-top:8px;font-size:.9rem;color:#b00020}
